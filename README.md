@@ -12,6 +12,7 @@ A guide for getting set up with Claude Code and the tools around it.
 ## Getting Started
 
 3. [Installing Claude Code](03-install.md) - Install and log in
-4. [Git Worktrees](04-worktrees.md) - Clone the repo and work on multiple branches at once
-5. [Planning and Accepting Edits](05-plan-and-accept-edits.md) - The typical plan-then-implement workflow
-6. [Subagents](06-subagents.md) - Running parallel, independent tasks
+4. [CLAUDE.md and Context](04-claude-md-and-context.md) - Project instructions and managing the context window
+5. [Git Worktrees](05-worktrees.md) - Clone the repo and work on multiple branches at once
+6. [Planning and Accepting Edits](06-plan-and-accept-edits.md) - The typical plan-then-implement workflow
+7. [Subagents](07-subagents.md) - Running parallel, independent tasks
